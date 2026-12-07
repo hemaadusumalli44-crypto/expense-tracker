@@ -1,10 +1,9 @@
 from datetime import date
-from expense import create_expense
-from menu import show_menu
-from reports import category_report, analysis
-from file_manager import save_expenses, load_expenses
-from utils import get_total
-
+from src.expense import create_expense
+from src.menu import show_menu
+from src.reports import category_report, analysis
+from src.file_manager import save_expenses, load_expenses
+from src.utils import get_total
 expenses = load_expenses()
 
 while True:
