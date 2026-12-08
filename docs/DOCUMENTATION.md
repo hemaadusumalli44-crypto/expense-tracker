@@ -51,8 +51,8 @@ Both screenshots prove Add and Reporting are working.
 ## What Was NOT Done
 - Chart / Pie Chart - Not implemented in this version
 - Budget Check - Not implemented in this version
-Future scope lo chart add cheyavachu.
+In Future scope we can add chart
 
 ## Troubleshooting
 - pandas not found -> pip install pandas
-- expenses.csv not found -> First run lo auto create avuthundi
+- expenses.csv not found -> In first run it will auto create
